@@ -47,7 +47,7 @@ Our approach combines modern engineering, thoughtful design, and problem-solving
 
 ---
 
-## 🚀 What We Do
+## 🚀 What We Do ✅
 
 | Area | What We Build |
 |---|---|
