@@ -61,10 +61,11 @@ Our approach combines modern engineering, thoughtful design, and problem-solving
 
 ## 💼 Featured Products & Projects
 
-### 💳 Lipa Biz
+### 💳 LipaKings 
 **Business Payment & Management Platform**
 
-[Visit Lipa Biz](https://lipa-biz.dlabskenya.com)
+[Visit lipaKings](https://LipaKings.dlabskenya.com)
+
 
 A business management platform designed to simplify daily operations.
 
